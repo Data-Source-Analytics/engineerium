@@ -1,0 +1,38 @@
+{
+  "name": "Инженериум — платформа инженерного обучения",
+  "short_name": "Инженериум",
+  "description": "Образовательная программа «Инженерные решения для современного производства»: 5 разделов, 31 модуль, 75 дисциплин. Полный курс теории с формулами и таблицами, глоссарий, тесты и экзамены. Работает офлайн.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#100C0A",
+  "theme_color": "#100C0A",
+  "lang": "ru",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
